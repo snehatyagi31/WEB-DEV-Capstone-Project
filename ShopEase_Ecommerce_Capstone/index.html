@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ShopEase - Modern responsive e-commerce website">
+    <title>ShopEase | E-Commerce Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+        <a class="logo" href="#home">Shop<span>Ease</span></a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#products">Products</a>
+            <a href="#offers">Offers</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <div class="search-box">
+                <input type="search" placeholder="Search products..." aria-label="Search products">
+                <button type="button" aria-label="Search">⌕</button>
+            </div>
+            <a class="cart" href="#products" aria-label="Shopping cart">🛒</a>
+            <a class="login-btn" href="#contact">Login</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- ================= HERO ================= -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">WELCOME TO SHOPEASE</p>
+                <h1>Everything You Love, <span>All in One Place.</span></h1>
+                <p class="hero-text">
+                    Discover fashion, electronics, beauty, accessories and home
+                    essentials at attractive prices.
+                </p>
+
+                <div class="hero-buttons">
+                    <a class="btn primary-btn" href="#products">Shop Now →</a>
+                    <a class="btn secondary-btn" href="#categories">Explore Categories</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div><strong>10K+</strong><span>Products</span></div>
+                    <div><strong>5K+</strong><span>Happy Customers</span></div>
+                    <div><strong>24/7</strong><span>Support</span></div>
+                </div>
+            </div>
+
+            <div class="hero-visual" aria-label="E-commerce sale banner">
+                <div class="floating-card card-one">🛍️<span>New Arrivals</span></div>
+                <div class="hero-product">🛒</div>
+                <div class="sale-badge"><strong>60%</strong><span>OFF</span></div>
+                <div class="floating-card card-two">⚡<span>Fast Delivery</span></div>
+            </div>
+        </section>
+
+        <!-- ================= CATEGORIES ================= -->
+        <section class="section" id="categories">
+            <div class="section-heading">
+                <p class="eyebrow">SHOP BY CATEGORY</p>
+                <h2>Explore Our Categories</h2>
+                <span>Find everything you need in one place.</span>
+            </div>
+
+            <div class="category-grid">
+                <article class="category-card">
+                    <div class="category-icon">👗</div>
+                    <h3>Fashion</h3>
+                    <p>Latest styles & trends</p>
+                    <a href="#products">Shop Now →</a>
+                </article>
+
+                <article class="category-card">
+                    <div class="category-icon">💻</div>
+                    <h3>Electronics</h3>
+                    <p>Smart gadgets & devices</p>
+                    <a href="#products">Shop Now →</a>
+                </article>
+
+                <article class="category-card">
+                    <div class="category-icon">💄</div>
+                    <h3>Beauty</h3>
+                    <p>Beauty & skincare</p>
+                    <a href="#products">Shop Now →</a>
+                </article>
+
+                <article class="category-card">
+                    <div class="category-icon">🏠</div>
+                    <h3>Home & Living</h3>
+                    <p>Make your home beautiful</p>
+                    <a href="#products">Shop Now →</a>
+                </article>
+
+                <article class="category-card">
+                    <div class="category-icon">👟</div>
+                    <h3>Footwear</h3>
+                    <p>Comfort & style</p>
+                    <a href="#products">Shop Now →</a>
+                </article>
+
+                <article class="category-card">
+                    <div class="category-icon">👜</div>
+                    <h3>Accessories</h3>
+                    <p>Complete your look</p>
+                    <a href="#products">Shop Now →</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================= PRODUCTS ================= -->
+        <section class="section products-section" id="products">
+            <div class="section-heading">
+                <p class="eyebrow">OUR COLLECTION</p>
+                <h2>Trending Products</h2>
+                <span>Explore our most popular products.</span>
+            </div>
+
+            <div class="shop-layout">
+                <!-- FILTER SIDEBAR -->
+                <aside class="filter-sidebar">
+                    <h3>Filter Products</h3>
+
+                    <div class="filter-group">
+                        <h4>Category</h4>
+                        <label><input type="checkbox"> Fashion</label>
+                        <label><input type="checkbox"> Electronics</label>
+                        <label><input type="checkbox"> Beauty</label>
+                        <label><input type="checkbox"> Home & Living</label>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Price Range</h4>
+                        <label><input type="radio" name="price"> Under ₹1,000</label>
+                        <label><input type="radio" name="price"> ₹1,000 - ₹5,000</label>
+                        <label><input type="radio" name="price"> Above ₹5,000</label>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Rating</h4>
+                        <label><input type="checkbox"> ⭐⭐⭐⭐⭐</label>
+                        <label><input type="checkbox"> ⭐⭐⭐⭐ & above</label>
+                    </div>
+
+                    <button class="filter-btn" type="button">Apply Filters</button>
+                </aside>
+
+                <!-- PRODUCT GRID -->
+                <div class="product-grid">
+                    <article class="product-card">
+                        <div class="product-image product-purple">
+                            <span class="product-emoji">👟</span>
+                            <span class="discount">-25%</span>
+                            <button class="wishlist" type="button" aria-label="Add sneakers to wishlist">♡</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">FOOTWEAR</p>
+                            <h3>Classic Sneakers</h3>
+                            <div class="rating">★★★★★ <span>(120)</span></div>
+                            <div class="price"><strong>₹1,499</strong><del>₹1,999</del></div>
+                            <button class="cart-btn" type="button">🛒 Add to Cart</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image product-blue">
+                            <span class="product-emoji">🎧</span>
+                            <span class="discount">-20%</span>
+                            <button class="wishlist" type="button" aria-label="Add headphones to wishlist">♡</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">ELECTRONICS</p>
+                            <h3>Wireless Headphones</h3>
+                            <div class="rating">★★★★☆ <span>(89)</span></div>
+                            <div class="price"><strong>₹2,399</strong><del>₹2,999</del></div>
+                            <button class="cart-btn" type="button">🛒 Add to Cart</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image product-orange">
+                            <span class="product-emoji">⌚</span>
+                            <span class="discount">-30%</span>
+                            <button class="wishlist" type="button" aria-label="Add smartwatch to wishlist">♡</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">ACCESSORIES</p>
+                            <h3>Smart Watch</h3>
+                            <div class="rating">★★★★★ <span>(156)</span></div>
+                            <div class="price"><strong>₹3,499</strong><del>₹4,999</del></div>
+                            <button class="cart-btn" type="button">🛒 Add to Cart</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image product-pink">
+                            <span class="product-emoji">🧴</span>
+                            <span class="discount">-15%</span>
+                            <button class="wishlist" type="button" aria-label="Add beauty set to wishlist">♡</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">BEAUTY</p>
+                            <h3>Beauty Care Set</h3>
+                            <div class="rating">★★★★☆ <span>(73)</span></div>
+                            <div class="price"><strong>₹899</strong><del>₹1,049</del></div>
+                            <button class="cart-btn" type="button">🛒 Add to Cart</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image product-green">
+                            <span class="product-emoji">💻</span>
+                            <span class="discount">-18%</span>
+                            <button class="wishlist" type="button" aria-label="Add laptop to wishlist">♡</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">ELECTRONICS</p>
+                            <h3>Premium Laptop</h3>
+                            <div class="rating">★★★★★ <span>(210)</span></div>
+                            <div class="price"><strong>₹54,999</strong><del>₹66,999</del></div>
+                            <button class="cart-btn" type="button">🛒 Add to Cart</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image product-peach">
+                            <span class="product-emoji">👜</span>
+                            <span class="discount">-35%</span>
+                            <button class="wishlist" type="button" aria-label="Add handbag to wishlist">♡</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">FASHION</p>
+                            <h3>Premium Handbag</h3>
+                            <div class="rating">★★★★★ <span>(102)</span></div>
+                            <div class="price"><strong>₹1,949</strong><del>₹2,999</del></div>
+                            <button class="cart-btn" type="button">🛒 Add to Cart</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= OFFER ================= -->
+        <section class="offer-section" id="offers">
+            <div class="offer-content">
+                <p>LIMITED TIME OFFER</p>
+                <h2>MEGA SALE</h2>
+                <h3>Up to <span>60% OFF</span></h3>
+                <p>Grab your favourite products before the sale ends!</p>
+                <a class="btn offer-btn" href="#products">Shop Sale →</a>
+            </div>
+        </section>
+
+        <!-- ================= PRODUCT DETAIL ================= -->
+        <section class="section product-detail">
+            <div class="section-heading">
+                <p class="eyebrow">FEATURED PRODUCT</p>
+                <h2>Product Details</h2>
+            </div>
+
+            <div class="detail-container">
+                <div class="detail-image">
+                    <span>👟</span>
+                    <div class="detail-tag">BEST SELLER</div>
+                </div>
+
+                <div class="detail-content">
+                    <p class="product-category">PREMIUM FOOTWEAR</p>
+                    <h2>Classic Premium Sneakers</h2>
+                    <div class="detail-rating">★★★★★ <span>4.8 / 5</span></div>
+
+                    <p>
+                        Stylish and comfortable sneakers designed for everyday use.
+                        A perfect combination of comfort, quality and modern style.
+                    </p>
+
+                    <div class="detail-price">₹1,499 <del>₹1,999</del></div>
+
+                    <div class="size-section">
+                        <strong>Select Size:</strong>
+                        <div class="size-buttons">
+                            <button type="button">6</button>
+                            <button type="button">7</button>
+                            <button type="button">8</button>
+                            <button type="button">9</button>
+                            <button type="button">10</button>
+                        </div>
+                    </div>
+
+                    <button class="big-cart" type="button">🛒 Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= BENEFITS ================= -->
+        <section class="section benefits">
+            <div class="section-heading">
+                <p class="eyebrow">WHY SHOPEASE?</p>
+                <h2>Why Choose Us</h2>
+            </div>
+
+            <div class="benefit-grid">
+                <article class="benefit-card">
+                    <span>🚚</span>
+                    <h3>Fast Delivery</h3>
+                    <p>Quick and reliable delivery at your doorstep.</p>
+                </article>
+
+                <article class="benefit-card">
+                    <span>🔒</span>
+                    <h3>Secure Payment</h3>
+                    <p>Your payments are safe and protected.</p>
+                </article>
+
+                <article class="benefit-card">
+                    <span>↩️</span>
+                    <h3>Easy Returns</h3>
+                    <p>Simple and convenient return process.</p>
+                </article>
+
+                <article class="benefit-card">
+                    <span>📞</span>
+                    <h3>24/7 Support</h3>
+                    <p>Our support team is always ready to help.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================= REVIEWS ================= -->
+        <section class="section reviews">
+            <div class="section-heading">
+                <p class="eyebrow">CUSTOMER REVIEWS</p>
+                <h2>What Our Customers Say</h2>
+            </div>
+
+            <div class="review-grid">
+                <article class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Amazing shopping experience. The products are really good and delivery was fast."</p>
+                    <h4>— Ananya</h4>
+                </article>
+
+                <article class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"The website is easy to use and I found exactly what I was looking for."</p>
+                    <h4>— Riya</h4>
+                </article>
+
+                <article class="review-card">
+                    <div class="review-stars">★★★★☆</div>
+                    <p>"Good products at reasonable prices. I will definitely shop again."</p>
+                    <h4>— Aarav</h4>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+        <section class="section contact" id="contact">
+            <div class="section-heading">
+                <p class="eyebrow">GET IN TOUCH</p>
+                <h2>Contact Us</h2>
+                <span>Have any questions? We would love to hear from you.</span>
+            </div>
+
+            <form class="contact-form">
+                <div class="form-row">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <input type="text" placeholder="Subject" required>
+                <textarea rows="6" placeholder="Write your message..." required></textarea>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-about">
+                <a class="logo" href="#home">Shop<span>Ease</span></a>
+                <p>
+                    Your one-stop destination for fashion, electronics,
+                    beauty and lifestyle products.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#products">Products</a>
+                <a href="#offers">Offers</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Customer Service</h3>
+                <a href="#">Help Center</a>
+                <a href="#">Shipping</a>
+                <a href="#">Returns</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook">f</a>
+                    <a href="#" aria-label="Instagram">◎</a>
+                    <a href="#" aria-label="Twitter">𝕏</a>
+                    <a href="#" aria-label="YouTube">▶</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            © 2026 ShopEase. All Rights Reserved.
+        </div>
+    </footer>
+</body>
+</html>

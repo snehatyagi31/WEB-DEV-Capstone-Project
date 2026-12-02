@@ -1,0 +1,1 @@
+No external images are required in this version. Product visuals are created with emoji/CSS so the project works immediately after download.
